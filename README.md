@@ -10,4 +10,3 @@
 
 <h3 align="left">Support:</h3>
 <p><a href="/https://bmc.link/said18"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://bmc.link/said18" /></a></p><br><br>
-- 📫 How to reach me **msaliogullari@gmail.com**
