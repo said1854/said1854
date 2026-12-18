@@ -8,7 +8,7 @@ I'm a self-taught software developer in Ontario, Canada. I build game mods, web 
 
 [![Driving a taxi in CityDriver, with navigation signs, minimap and speedometer](https://raw.githubusercontent.com/said1854/cs2-citydriver/HEAD/publish/screenshot-1.jpg)](https://github.com/said1854/cs2-citydriver)
 
-**[Get it on Paradox Mods](https://mods.paradoxplaza.com/mods/172768/Any)** · [Source code](https://github.com/said1854/cs2-citydriver) · [Report a bug](https://github.com/said1854/cs2-citydriver/issues)
+**[Get it on Paradox Mods](https://mods.paradoxplaza.com/mods/172768/Windows)** · [Source code](https://github.com/said1854/cs2-citydriver) · [Report a bug](https://github.com/said1854/cs2-citydriver/issues)
 
 ## What I work with
 
