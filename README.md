@@ -28,9 +28,11 @@ C# / .NET · TypeScript · JavaScript · Python · React · Next.js · Node.js
 <a href="https://github.com/said1854/cs2-citydriver"><img src="https://raw.githubusercontent.com/said1854/cs2-citydriver/HEAD/publish/screenshot-1.jpg" width="49%" alt="Driving a taxi in CityDriver, with navigation signs, minimap and speedometer"></a>
 <a href="https://github.com/said1854/cs2-citydriver"><img src="https://raw.githubusercontent.com/said1854/cs2-citydriver/HEAD/publish/screenshot-2.jpg" width="49%" alt="Driving a car under a bridge in CityDriver"></a>
 
-**Istanbul towers:** [Galata Tower](https://mods.paradoxplaza.com/mods/172674/Windows) · [Maiden's Tower](https://mods.paradoxplaza.com/mods/172754/Windows) · [Çamlıca Tower](https://mods.paradoxplaza.com/mods/172755/Windows)
+**Landmarks:** buildings for your city, modelled and textured from scratch.
 
-<img src="istanbul-towers.jpg" width="420" alt="Renders of Çamlıca Tower, Galata Tower and Maiden's Tower">
+<img src="landmarks.jpg" width="100%" alt="Ortaköy Mosque, Hagia Sophia, Sultan Ahmet Mosque, Taj Mahal, Dolmabahçe Palace, Grand Bazaar, Topkapı Palace, Hasan Paşa Hanı, Taj Mahal complex and Saigon Central Post Office">
+
+On Paradox Mods: [Galata Tower](https://mods.paradoxplaza.com/mods/172674/Windows) · [Maiden's Tower](https://mods.paradoxplaza.com/mods/172754/Windows) · [Çamlıca Tower](https://mods.paradoxplaza.com/mods/172755/Windows) · [Ortaköy Mosque](https://mods.paradoxplaza.com/mods/172806/Windows) · [Hagia Sophia](https://mods.paradoxplaza.com/mods/172808/Windows) · [Dolmabahçe Palace](https://mods.paradoxplaza.com/mods/172810/Windows)
 
 Two more code mods are planned, one of them for street names.
 
