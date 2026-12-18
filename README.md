@@ -10,6 +10,18 @@ I'm a self-taught software developer in Ontario, Canada. I build game mods, web 
 
 **[Get it on Paradox Mods](https://mods.paradoxplaza.com/mods/172768/Windows)** · [Source code](https://github.com/said1854/cs2-citydriver) · [Report a bug](https://github.com/said1854/cs2-citydriver/issues)
 
+## 🏙️ Asset packs: Istanbul towers
+
+Landmarks for your city, modelled and textured from scratch.
+
+<img src="istanbul-towers.jpg" width="420" alt="Renders of Çamlıca Tower, Galata Tower and Maiden's Tower">
+
+[Galata Tower](https://mods.paradoxplaza.com/mods/172674/Windows) · [Maiden's Tower](https://mods.paradoxplaza.com/mods/172754/Windows) · [Çamlıca Tower](https://mods.paradoxplaza.com/mods/172755/Windows)
+
+## 🛠️ Coming next
+
+Two more code mods are planned.
+
 ## What I work with
 
 C# / .NET · TypeScript · JavaScript · Python · React · Next.js · Node.js
