@@ -20,7 +20,7 @@ Landmarks for your city, modelled and textured from scratch.
 
 ## 🛠️ Coming next
 
-Two more code mods are planned.
+Two more code mods are planned, one of them for street names.
 
 ## What I work with
 
