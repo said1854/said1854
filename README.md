@@ -7,6 +7,7 @@ I'm a self-taught software developer in Ontario, Canada. I build open source too
 | Tool | What it does | Language |
 |---|---|---|
 | [repo-leakcheck](https://github.com/said1854/repo-leakcheck) | Finds personal data and plaintext passwords inside databases and archives before you publish a repository | Python |
+| [repo-frontpage](https://github.com/said1854/repo-frontpage) | Checks your public repositories for broken links, template READMEs and missing details | TypeScript |
 
 More tools are on the way.
 
