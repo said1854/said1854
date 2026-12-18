@@ -17,3 +17,5 @@ C# / .NET · TypeScript · JavaScript · Python · React · Next.js · Node.js
 ## Find me
 
 [LinkedIn](https://www.linkedin.com/in/said1854/) · [Medium](https://medium.com/@said1854) · [Buy me a coffee](https://bmc.link/said18)
+
+![Profile views](https://komarev.com/ghpvc/?username=said1854&label=Profile+views&color=blue)
