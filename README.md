@@ -30,7 +30,7 @@ C# / .NET · TypeScript · JavaScript · Python · React · Next.js · Node.js
 
 **Landmarks:** buildings for your city, modelled and textured from scratch.
 
-<img src="landmarks.jpg" width="100%" alt="One in-game view of the landmarks: Hagia Sophia, Dolmabahçe Palace, Grand Bazaar, Topkapı Palace, Taj Mahal, Hasan Paşa Hanı and Saigon Central Post Office">
+<img src="istanbul-towers.jpg" width="420" alt="Renders of Çamlıca Tower, Galata Tower and Maiden's Tower">
 
 On Paradox Mods: [Galata Tower](https://mods.paradoxplaza.com/mods/172674/Windows) · [Maiden's Tower](https://mods.paradoxplaza.com/mods/172754/Windows) · [Çamlıca Tower](https://mods.paradoxplaza.com/mods/172755/Windows) · [Ortaköy Mosque](https://mods.paradoxplaza.com/mods/172806/Windows) · [Hagia Sophia](https://mods.paradoxplaza.com/mods/172808/Windows) · [Dolmabahçe Palace](https://mods.paradoxplaza.com/mods/172810/Windows)
 
